@@ -1,0 +1,5 @@
+{
+  "name": "Calorie Vision AI",
+  "description": "An intelligent application that recognizes food items from images and provides an estimated calorie count, helping users track their dietary intake.",
+  "requestFramePermissions": []
+}
